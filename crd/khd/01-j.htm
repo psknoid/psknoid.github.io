@@ -1,0 +1,452 @@
+<html>
+
+<head>
+
+<TITLE>1. 전면 경혈도 보기</TITLE>
+
+<body bgcolor="#E7FFF3" text="black" link="blue" vlink="purple" alink="red">
+
+
+<!-- Copyright � 2004. Spidersoft Ltd -->
+<style>
+A.applink:hover {border: 2px dotted #DCE6F4;padding:2px;background-color:#ffff00;color:green;text-decoration:none}
+A.applink       {border: 2px dotted #DCE6F4;padding:2px;color:#2F5BFF;background:transparent;text-decoration:none}
+A.info          {color:#2F5BFF;background:transparent;text-decoration:none}
+A.info:hover    {color:green;background:transparent;text-decoration:underline}
+</style>
+<div style='BORDER: 1px solid #DCE6F4; MARGIN-TOP: 20px; MARGIN-BOTTOM: 20px; MARGIN-LEFT: 5px; MARGIN-RIGHT: 5px; PADDING: 5px; BACKGROUND-COLOR: #eef8ff;line-height:180%; COLOR: #000000; font-family: Arial; font-size: 8pt; width=100%; FILTER: progid:DXImageTransform.Microsoft.Gradient(GradientType=0, StartColorStr="#FFFFFFFF", EndColorStr="#F2F5FAFF");'>
+This page was saved using <a class="applink" href="http://www.spidersoft.com"><b>WebZIP 6.0.7.915</b></a>  (Unregistered) on  04/21/04 오후 3:56:41.<br>
+<b>Address:</b> <a class="info" href="http://www.balancemedical.com/sarm/crd/khd/01-j.htm">http://www.balancemedical.com/sarm/crd/khd/01-j.htm</a><br>
+<b>Title:</b> 1. 전면 경혈도 보기 &nbsp;&bull;&nbsp; <b>Size:</b> 5876 &nbsp;&bull;&nbsp; <b>Last Modified:</b> Mon, 09 Dec 2002 08:11:43 GMT<br></div>
+<!-- /Copyright � 2004. Spidersoft Ltd -->
+
+
+
+<style type="text/css">
+
+	#mglass {position:absolute;left:-2000;top:20;}
+
+	#thumb {position:absolute;left:-2000;top:20;}
+
+	#large {position:absolute;left:-2000;top:20;}
+
+	#framegif {position:absolute;left:-2000;top:20;}
+
+	.baseline	{
+
+		position:absolute;
+
+		left:10px;
+
+		top:10px;
+
+    	font-family:Arial;
+
+    	font-size:9pt;
+
+		color:000000;
+
+	}
+
+</STYLE>
+
+<SCRIPT LANGUAGE="JavaScript">
+
+<!-- Beginning of JavaScript -
+
+var isNav, isIE
+
+var offsetX, offsetY
+
+var selectedObj 
+
+
+
+var enlargefactor=5
+
+
+
+var largewidth = 200
+
+var largeheight = 300
+
+<!---------------------- 확대화면 위치 ---------------->
+
+var largeleft = 235
+
+var largetop = 10
+
+
+
+var thumbwidth = Math.floor(largewidth/enlargefactor)
+
+var thumbheight = Math.floor(largeheight/enlargefactor)
+
+<!---------------------- 축소화면 위치 ---------------->
+
+var thumbleft = 2
+
+var thumbtop = 2
+
+<!---------------------- 확대화면 크기 ---------------->
+
+var mglasswidth = 100
+
+var mglassheight = 100
+
+<!---------------------- 돋보기 위치 ---------------->
+
+var mglassleft = 80
+
+var mglasstop = 60
+
+
+
+var difleft= largeleft-thumbleft
+
+var diftop= largetop-thumbtop
+
+
+
+var clippoints
+
+
+
+var cliptop = (thumbheight-mglassheight)*enlargefactor
+
+var clipbottom = cliptop+(mglassheight*enlargefactor)
+
+var clipleft =(thumbwidth-mglasswidth)*enlargefactor
+
+var clipright = clipleft+(mglasswidth*enlargefactor)
+
+
+
+
+
+if (parseInt(navigator.appVersion) >= 4) {
+
+	if (navigator.appName == "Netscape") {
+
+		isNav = true
+
+	} else {
+
+		isIE = true
+
+	}
+
+}
+
+
+
+function setZIndex(obj, zOrder) {
+
+	obj.zIndex = zOrder
+
+}
+
+
+
+function shiftTo(obj, x, y) {
+
+	if (isNav) {
+
+		obj.moveTo(x,y)
+
+	} else {
+
+		obj.pixelLeft = x
+
+		obj.pixelTop = y
+
+	}	
+
+	cliptop = (y-thumbtop)*enlargefactor
+
+	clipbottom = cliptop+(mglassheight*enlargefactor)
+
+	clipleft = (x-thumbleft)*enlargefactor
+
+	clipright = clipleft+(mglasswidth*enlargefactor)
+
+
+
+	
+
+	if (document.all) {
+
+		clippoints ="rect("+cliptop+" "+clipright+" "+clipbottom+" "+clipleft+")"
+
+		document.all.large.style.posTop=largetop-cliptop
+
+		document.all.large.style.posLeft=largeleft-clipleft
+
+		document.all.large.style.clip=clippoints
+
+	}
+
+	if (document.layers) {
+
+		document.large.top=largetop-cliptop
+
+		document.large.left=largeleft-clipleft
+
+		document.large.clip.left = clipleft
+
+		document.large.clip.right = clipright
+
+		document.large.clip.top = cliptop
+
+		document.large.clip.bottom = clipbottom
+
+	}
+
+}
+
+
+
+function setSelectedElem(evt) {
+
+	if (isNav) {
+
+		var testObj
+
+		var clickX = evt.pageX
+
+		var clickY = evt.pageY
+
+		for (var i = document.layers.length - 1; i >= 0; i--) {
+
+			testObj = document.layers[i]
+
+			if ((clickX > testObj.left) && 
+
+				(clickX < testObj.left + testObj.clip.width) && 
+
+				(clickY > testObj.top) && 
+
+				(clickY < testObj.top + testObj.clip.height)) {
+
+					selectedObj = testObj
+
+					setZIndex(selectedObj, 100)
+
+					return
+
+			}
+
+		}
+
+	} else {
+
+		var imgObj = window.event.srcElement
+
+		if (imgObj.parentElement.id.indexOf("mglass") != -1) {
+
+			selectedObj = imgObj.parentElement.style
+
+			setZIndex(selectedObj,100)
+
+			return
+
+		}
+
+	}
+
+	selectedObj = null
+
+	return
+
+}
+
+
+
+function dragIt(evt) {
+
+	if (selectedObj) {
+
+		if (isNav) {
+
+			shiftTo(selectedObj, (evt.pageX - offsetX), (evt.pageY - offsetY))
+
+		} else {
+
+			shiftTo(selectedObj, (window.event.clientX - offsetX), (window.event.clientY - offsetY))
+
+			return false
+
+		}
+
+	}
+
+}
+
+
+
+function engage(evt) {
+
+	setSelectedElem(evt)
+
+	if (selectedObj) {
+
+		if (isNav) {
+
+			offsetX = evt.pageX - selectedObj.left
+
+			offsetY = evt.pageY - selectedObj.top
+
+		} else {
+
+			offsetX = window.event.offsetX
+
+			offsetY = window.event.offsetY
+
+		}
+
+	}
+
+	return false
+
+}
+
+
+
+function release(evt) {
+
+	if (selectedObj) {
+
+		setZIndex(selectedObj, 0)
+
+		selectedObj = null
+
+	}
+
+}
+
+
+
+function setNavEventCapture() {
+
+	if (isNav) {
+
+		document.captureEvents(Event.MOUSEDOWN | Event.MOUSEMOVE | Event.MOUSEUP)
+
+	}
+
+}
+
+
+
+function init() {
+
+
+
+	if (document.layers) {
+
+		document.large.left=largeleft
+
+		document.large.top=largetop
+
+		
+
+		document.framegif.left=largeleft-3
+
+		document.framegif.top=largetop-3
+
+	
+
+		document.thumb.left=thumbleft
+
+		document.thumb.top=thumbtop
+
+	
+
+		document.mglass.left=mglassleft
+
+		document.mglass.top=mglasstop
+
+		
+
+		document.large.clip.left = 0
+
+		document.large.clip.right = 0
+
+		document.large.clip.top = 0
+
+		document.large.clip.bottom = 0
+
+		
+
+		setNavEventCapture()
+
+	}
+
+	
+
+	if (document.all) {
+
+		document.all.large.style.posLeft=largeleft
+
+		document.all.large.style.posTop=largetop
+
+		
+
+		document.all.framegif.style.posLeft=largeleft-3
+
+		document.all.framegif.style.posTop=largetop-3
+
+	
+
+		document.all.thumb.style.posLeft=thumbleft
+
+		document.all.thumb.style.posTop=thumbtop
+
+	
+
+		document.all.mglass.style.posLeft=mglassleft
+
+		document.all.mglass.style.posTop=mglasstop
+
+		document.all.large.style.clip="rect(0 0 0 0)"
+
+	}
+
+	
+
+	document.onmousedown = engage
+
+	document.onmousemove = dragIt
+
+	document.onmouseup = release
+
+}
+
+// - End of JavaScript - -->
+
+</SCRIPT>
+
+ 
+
+</HEAD> 
+
+<!---------------------- 이미지 크기 ---------------->
+
+<BODY onLoad="init()"> 
+
+<DIV ID="thumb"><IMG NAME="thumbpic" SRC="../../images/crd/crdjpg/l-j.jpg" width=225></DIV>
+
+<DIV ID="framegif"><IMG NAME="framepic" SRC="../../images/crd/crdjpg/frame.gif" width="508" height="508"></DIV>
+
+<DIV ID="large"><IMG NAME="largepic" SRC="../../images/crd/crdjpg/l-j.jpg" width=1246></DIV>
+
+<DIV ID="mglass"><IMG NAME="mglasspic" SRC="../../images/crd/crdjpg/mglass.gif" width="50" height="50"></DIV>
+
+
+
+</BODY> 
+
+</HTML>
+
+
+

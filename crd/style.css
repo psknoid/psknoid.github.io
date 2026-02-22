@@ -1,0 +1,56 @@
+BODY { font: 10pt ±¼¸²; 
+
+	border-width: 0 0 0 0; 
+
+	border-color: #2F304F; 
+
+	border-style: solid; 
+
+	background: url(../images/back/back2.jpg) 0px 0px repeat-y; 
+
+	background-repeat:repeat;	
+
+	background-attachment:fixed; 
+
+	background-position:50% 50%;}
+
+
+
+BODY,TD,TR,input,DIV,form{font-size:9pt; font-family:Tahoma,±¼¸²,±¼¸²Ã¼,Verdana,MS Sans Serif,Courier New;}
+
+A:link {text-decoration: none}
+
+A:visited {text-decoration: none}
+
+A:hover {color: red; text-decoration: underline}
+
+
+
+.h1 { font-family:±¼¸²; font-size:12pt; color:rgb(135,135,222); }
+
+.bd { font-family:±¼¸²; font-size:10pt; color:rgb(70,70,70); line-height:150%; text-indent:5pt;}
+
+.a { color:rgb(204,153,0); text-decoration:none; }
+
+
+
+.box1 {font-family:±¼¸²,Tahoma,Verdana,MS Sans Serif; color:#003362; font-size:10pt; border-width:1; border-style:solid; border-color:#666666; text-align:center;}
+
+.Style8{font-size:8pt; color:#333344;  text-align:left; }
+
+.Style9{font-size:9pt; color:#333344;  text-align:left; }
+
+.Style10{font-size:10pt; color:#333344;  text-align:left; }
+
+.Style11{font-size:11pt; color:#333344;  text-align:left; }
+
+.Style12{font-size:12pt; color:#333344;  text-align:left; }
+
+.Style13{font-size:13pt; color:#333344;  text-align:center; }
+
+
+
+
+
+
+
